@@ -31,3 +31,4 @@ java -jar jar_corregido/SistemaGestionContable.jar
 - `original`: `.jar` original y código recuperado con JD-GUI
 - `pruebas`: programa que compara los dos `.jar`
 - `capturas`: capturas de pantalla del procedimiento
+- `informe`: informe en PDF
