@@ -1,4 +1,3 @@
-// Uso: java pruebas/CompararJars.java original/SistemaGestionContable.jar jar_corregido/SistemaGestionContable.jar
 import java.lang.reflect.*; import java.net.*; import java.io.File; import java.util.*;
 public class CompararJars {
   static Object[] apps = new Object[2];
